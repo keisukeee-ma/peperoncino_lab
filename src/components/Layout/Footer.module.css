@@ -1,0 +1,13 @@
+/* Footer.module.css */
+.footer {
+    padding: var(--space-8) 0;
+    margin-top: auto;
+    border-top: 1px solid var(--color-border);
+    background-color: var(--color-bg-sub);
+    color: var(--color-text-sub);
+    font-size: var(--font-size-xs);
+}
+
+.container {
+    text-align: center;
+}
